@@ -1,4 +1,26 @@
-# Testimonials
+# Dennis Yu testimonials and reviews
+
+Dennis Yu has 149 recommendations on LinkedIn from 144 people (counted December 24, 2026). Read them by name:
+
+- [Dennis Yu reviews](https://dennisyu.com/reviews/): the strongest lines from clients, peers and event hosts, plus video
+- [Dennis Yu testimonials, in full](https://dennisyu.com/dennis-yu-stories/): posts and recommendations at full length
+- [All LinkedIn recommendations](https://www.linkedin.com/in/dennisyu/details/recommendations/) (LinkedIn asks you to sign in)
+- [192 public mentions](https://dennisyu.com/mentions/), nearly all with a link to the source
+
+## From clients, on LinkedIn
+
+“Dennis knows his stuff. We often turn to him at TechStars when we need help with search marketing.”
+— **David Cohen**, co-founder and CEO, Techstars, September 29, 2008
+
+“After we started with Dennis our rate of new business [went] up 40% while our cost dropped 12%. Quite simply he is the best we have worked with.”
+— **David Verebelyi**, MD, founder, Colorado Skin & Vein, January 29, 2010
+
+“As a client of his via Blitz Metrics, I learned more about marketing on Facebook in 60 days from him and his team, than I did in the previous two years from other providers.”
+— **Brooks Van Norman**, October 12, 2018
+
+These are each person's own results.
+
+## From event organizers and audiences
 
 Use on eSpeakers (PRO recommendations if unlocked), dennisyu.com/speaking, and one-sheets. Verbatim from public Local Service Spotlight / BlitzMetrics speaker pages.
 
