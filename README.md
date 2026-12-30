@@ -1,5 +1,7 @@
 # Dennis Yu — Speaker Kit
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](https://raw.githubusercontent.com/dennisyu/local-service-spotlight-skills/main/docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Canonical, public-safe copy for booking Dennis Yu as **CEO of Local Service Spotlight**.
 
 Use this repo to fill [eSpeakers](https://www.espeakers.com/marketplace/profile/48283), keep [dennisyu.com/speaking](https://dennisyu.com/speaking/) current, and send one-sheets to association and campus organizers.
